@@ -81,6 +81,7 @@ planning affordances, or simulation transfer.
 | [Murre](https://arxiv.org/abs/2503.14483)                                                        | 2025 | arXiv   | Uses SfM-guided monocular depth estimation for robust sparse-view multi-view reconstruction.             |
 | [Depth Anything 3](https://arxiv.org/abs/2511.10647)                                             | 2025 | arXiv   | Predicts spatially consistent depth and rays from arbitrary view sets for geometry recovery.             |
 | [SpatialLM](https://arxiv.org/abs/2506.07491)                                                    | 2025 | NeurIPS | Turns point clouds into structured indoor layouts and object boxes with a multimodal LLM.                |
+| [ZWM](https://arxiv.org/abs/2604.10333)                                                          | 2026 | arXiv   | Uses stereo optical flow to estimate relative depth without task-specific training.                      |
 
 ## Spatial Reasoning and Planning
 
