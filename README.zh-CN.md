@@ -66,6 +66,7 @@
 | [Murre](https://arxiv.org/abs/2503.14483)                                                        | 2025 | arXiv   | 用 SfM 引导单目深度估计，提升稀疏多视角重建的鲁棒性。                      |
 | [Depth Anything 3](https://arxiv.org/abs/2511.10647)                                             | 2025 | arXiv   | 从任意视角集合预测空间一致的深度和射线，用于几何恢复。                        |
 | [SpatialLM](https://arxiv.org/abs/2506.07491)                                                    | 2025 | NeurIPS | 用多模态 LLM 将点云转为结构化室内布局和有向物体框。                       |
+| [ZWM](https://arxiv.org/abs/2604.10333)                                                          | 2026 | arXiv   | 通过双目图像间的光流零样本判断两点的相对深度。                            |
 
 ## 空间推理与规划
 
